@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+
+   <AbilityUser.AbilityDef Name="StarPlatinumOn">
+    <abilityClass>AbilityUser.PawnAbility</abilityClass>
+    <uiIconPath>UI/starplatinumon</uiIconPath>
+    <defName>StarPlatinumOn</defName>
+    <label>StarPlatinum</label>
+    <description>Turn on StarPlatinum. 
+You will be able to use skills. 
+「StarPlatinum!!」</description>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+        <verbClass>AbilityUser.Verb_UseAbility</verbClass>
+			  <tooltipShowProjectileDamage>false</tooltipShowProjectileDamage>
+			  <tooltipShowExtraDamages>false</tooltipShowExtraDamages>
+			  <tooltipShowHediffsToApply>false</tooltipShowHediffsToApply>
+			  <tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+        <hasStandardCommand>true</hasStandardCommand>
+        <abilityDef>StarPlatinumOn</abilityDef>
+        <isViolent>false</isViolent>
+        <warmupTime>0</warmupTime>
+        <SecondsToRecharge>0</SecondsToRecharge>
+        <range>0</range>
+        <muzzleFlashScale>10</muzzleFlashScale>
+        <isPrimary>false</isPrimary>
+        <AbilityTargetCategory>TargetSelf</AbilityTargetCategory>
+        <targetParams>
+            <canTargetPawns>true</canTargetPawns>
+            <canTargetBuildings>false</canTargetBuildings>
+            <canTargetSelf>true</canTargetSelf>
+            <canTargetLocations>false</canTargetLocations>
+        </targetParams>
+        <hediffsToApply>
+	        <li>
+	          <hediffDef>StandOnHD</hediffDef>
+	          <applyChance>1.0</applyChance>
+			      <severity>1.0</severity>
+	        </li>
+        </hediffsToApply>
+    </MainVerb>
+  </AbilityUser.AbilityDef>
+
+  <AbilityUser.AbilityDef Name="OraPunch">
+    <abilityClass>AbilityUser.PawnAbility</abilityClass>
+    <uiIconPath>UI/orapunch</uiIconPath>
+    <defName>SingleOraPunchAbility</defName>
+    <label>OraPunch</label>
+    <description>Punch StarPlatinum.
+「Ora!」</description>
+	  <MainVerb Class="AbilityUser.VerbProperties_Ability">
+        <verbClass>AbilityUser.Verb_UseAbility</verbClass>
+			    <tooltipShowProjectileDamage>true</tooltipShowProjectileDamage>
+			    <tooltipShowExtraDamages>true</tooltipShowExtraDamages>
+			    <tooltipShowHediffsToApply>true</tooltipShowHediffsToApply>
+			    <tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Projectile_OraPunch</defaultProjectile>
+		    <abilityDef>SingleOraPunchAbility</abilityDef>
+        <warmupTime>0</warmupTime>
+        <SecondsToRecharge>0</SecondsToRecharge>
+        <range>3</range>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <isPrimary>false</isPrimary>
+		    <isViolent>true</isViolent>
+        <canCastInMelee>true</canCastInMelee>
+		    <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+		    <AlwaysHits>true</AlwaysHits>
+		    <targetParams>
+			      <canTargetPawns>true</canTargetPawns>
+			      <canTargetBuildings>true</canTargetBuildings>
+			      <canTargetSelf>false</canTargetSelf>
+			      <canTargetLocations>false</canTargetLocations>
+		    </targetParams>
+    </MainVerb>
+  </AbilityUser.AbilityDef>
+
+  <AbilityUser.AbilityDef Name="Orarush">
+    <abilityClass>AbilityUser.PawnAbility</abilityClass>
+    <uiIconPath>UI/orarush</uiIconPath>
+    <defName>OrarushAbility</defName>
+    <label>Orarush</label>
+    <description>Orarush StarPlatinum.
+「OraOraOraOraOra!!」</description>
+	  <MainVerb Class="AbilityUser.VerbProperties_Ability">
+        <verbClass>AbilityUser.Verb_UseAbility</verbClass>
+			      <tooltipShowProjectileDamage>true</tooltipShowProjectileDamage>
+			      <tooltipShowExtraDamages>true</tooltipShowExtraDamages>
+			      <tooltipShowHediffsToApply>true</tooltipShowHediffsToApply>
+			      <tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+        <hasStandardCommand>true</hasStandardCommand>
+        
+        <defaultProjectile>Projectile_OraPunch</defaultProjectile>
+		    <abilityDef>OrarushAbility</abilityDef>
+        <warmupTime>0</warmupTime>
+        <SecondsToRecharge>4</SecondsToRecharge>
+        <range>3</range>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <isPrimary>false</isPrimary>
+		    <isViolent>true</isViolent>
+		    <burstShotCount>250</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+		    <AlwaysHits>true</AlwaysHits>
+		    <targetParams>
+			      <canTargetPawns>true</canTargetPawns>
+			      <canTargetBuildings>true</canTargetBuildings>
+			      <canTargetSelf>false</canTargetSelf>
+			      <canTargetLocations>false</canTargetLocations>
+		    </targetParams>
+    </MainVerb>
+  </AbilityUser.AbilityDef>
+
+   <AbilityUser.AbilityDef Name="TimeStopMod">
+    <abilityClass>AbilityUser.PawnAbility</abilityClass>
+    <uiIconPath>UI/starplatinumtheworld</uiIconPath>
+    <defName>TimeStopAbility</defName>
+    <label>StarPlatinum TheWorld</label>
+    <description>Everything except myself stops.
+「ORE GA TOKIWO TOMETA...」</description>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+        <verbClass>TimeStopMod.Verb_TimeStop</verbClass>
+			  <tooltipShowProjectileDamage>false</tooltipShowProjectileDamage>
+			  <tooltipShowExtraDamages>false</tooltipShowExtraDamages>
+			  <tooltipShowHediffsToApply>false</tooltipShowHediffsToApply>
+			  <tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+        <hasStandardCommand>true</hasStandardCommand>
+        <abilityDef>TimeStopAbility</abilityDef>
+        <isViolent>false</isViolent>
+        <warmupTime>0</warmupTime>
+        <SecondsToRecharge>25.0</SecondsToRecharge>
+        <range>0</range>
+        <muzzleFlashScale>10</muzzleFlashScale>
+        <isPrimary>false</isPrimary>
+        <AbilityTargetCategory>TargetSelf</AbilityTargetCategory>
+        <targetParams>
+            <canTargetPawns>true</canTargetPawns>
+            <canTargetBuildings>false</canTargetBuildings>
+            <canTargetSelf>true</canTargetSelf>
+            <canTargetLocations>false</canTargetLocations>
+        </targetParams>
+        <hediffsToApply>
+	        <li>
+	          <hediffDef>TimeStopAbilityHD</hediffDef>
+	          <applyChance>1.0</applyChance>
+			      <severity>1.0</severity>
+	        </li>
+        </hediffsToApply>
+    </MainVerb>
+  </AbilityUser.AbilityDef>
+
+   <AbilityUser.AbilityDef Name="StandShield">
+    <abilityClass>AbilityUser.PawnAbility</abilityClass>
+    <uiIconPath>UI/standshield</uiIconPath>
+    <defName>StandShieldAbility</defName>
+    <label>Protect</label>
+    <description>Stop the bullet. Not damaged by bullets.</description>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+        <verbClass>AbilityUser.Verb_UseAbility</verbClass>
+			  <tooltipShowProjectileDamage>false</tooltipShowProjectileDamage>
+			  <tooltipShowExtraDamages>false</tooltipShowExtraDamages>
+			  <tooltipShowHediffsToApply>false</tooltipShowHediffsToApply>
+			  <tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+        <hasStandardCommand>true</hasStandardCommand>
+        <abilityDef>StandShieldAbility</abilityDef>
+        <isViolent>false</isViolent>
+        <warmupTime>0</warmupTime>
+        <SecondsToRecharge>25.0</SecondsToRecharge>
+        <range>0</range>
+        <muzzleFlashScale>10</muzzleFlashScale>
+        <isPrimary>false</isPrimary>
+        <AbilityTargetCategory>TargetSelf</AbilityTargetCategory>
+        <targetParams>
+            <canTargetPawns>true</canTargetPawns>
+            <canTargetBuildings>false</canTargetBuildings>
+            <canTargetSelf>true</canTargetSelf>
+            <canTargetLocations>false</canTargetLocations>
+        </targetParams>
+        <hediffsToApply>
+	        <li>
+	          <hediffDef>StandShieldHD</hediffDef>
+	          <applyChance>1.0</applyChance>
+			      <severity>1.0</severity>
+	        </li>
+        </hediffsToApply>
+    </MainVerb>
+  </AbilityUser.AbilityDef>
+
+  <HediffDef>
+    <defName>StandOnHD</defName>
+	  <hediffClass>HediffWithComps</hediffClass>
+	  <label>StandOnHD</label>
+    <defaultLabelColor>(.4,.65,1)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+	  <makesSickThought>false</makesSickThought>
+	  <tendable>false</tendable>
+	  <maxSeverity>6.0</maxSeverity>
+	  <initialSeverity>.5</initialSeverity>
+	  <isBad>false</isBad>
+	  <comps>
+      <li>
+        <compClass>TimeStopMod.HediffComp_StandOn</compClass>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.5</severityPerDay>
+      </li>	  
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>StandShieldHD</defName>
+	  <hediffClass>HediffWithComps</hediffClass>
+	  <label>StandShieldHD</label>
+    <defaultLabelColor>(.4,.65,1)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+	  <makesSickThought>false</makesSickThought>
+	  <tendable>false</tendable>
+	  <maxSeverity>6.0</maxSeverity>
+	  <initialSeverity>.5</initialSeverity>
+	  <isBad>false</isBad>
+	  <comps>
+      <li>
+        <compClass>TimeStopMod.HediffComp_StandShield</compClass>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.5</severityPerDay>
+      </li>	  
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TimeStopAbilityHD</defName>
+	  <hediffClass>HediffWithComps</hediffClass>
+	  <label>TimeStopHD</label>
+    <defaultLabelColor>(.4,.65,1)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+	  <makesSickThought>false</makesSickThought>
+	  <tendable>false</tendable>
+	  <maxSeverity>6.0</maxSeverity>
+	  <initialSeverity>.5</initialSeverity>
+	  <isBad>false</isBad>
+	  <comps>
+      <li>
+        <compClass>TimeStopMod.HediffComp_TimeStop</compClass>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.5</severityPerDay>
+      </li>	  
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TimeStopShieldHD</defName>
+	  <hediffClass>HediffWithComps</hediffClass>
+	  <label>TimeStopShieldHD</label>
+    <defaultLabelColor>(.4,.65,1)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+	  <makesSickThought>false</makesSickThought>
+	  <tendable>false</tendable>
+	  <maxSeverity>6.0</maxSeverity>
+	  <initialSeverity>.5</initialSeverity>
+	  <isBad>false</isBad>
+	  <comps>
+      <li>
+        <compClass>TimeStopMod.HediffComp_TimeStopShield</compClass>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.5</severityPerDay>
+      </li>	  
+    </comps>
+  </HediffDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>StarPlatinumModel</defName>
+    <graphicData>
+        <texPath>Effects/starplatinummodel</texPath>
+        <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <thingClass>MoteThrownAttached</thingClass>
+    <altitudeLayer>Item</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+      <fadeInTime>0</fadeInTime>
+      <solidTime>180</solidTime>
+
+    </mote>
+  </ThingDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>TimeStopEffect</defName>
+    <graphicData>
+        <texPath>Effects/timestopeffect</texPath>
+        <shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <thingClass>MoteThrownAttached</thingClass>
+    <altitudeLayer>Skyfaller</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>2</solidTime>
+        <fadeOutTime>1</fadeOutTime>
+        <collide>false</collide>
+        <growthRate>200</growthRate>
+    </mote>
+  </ThingDef>
+
+  <DamageDef Name="TM_LocalInjuryBase" Abstract="True">
+    <workerClass>DamageWorker_AddInjury</workerClass>
+  </DamageDef>
+
+	<DamageDef ParentName="TM_LocalInjuryBase">
+		<defName>OraPunch</defName>
+		<workerClass>DamageWorker_Flame</workerClass>
+		<hasForcefulImpact>true</hasForcefulImpact>
+		<makesBlood>false</makesBlood>
+		<label>OraPunch</label>
+		<externalViolence>true</externalViolence>
+		<deathMessage>{0} has been consumned by fire.</deathMessage>
+		<harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+		<armorCategory>Heat</armorCategory>
+		<defaultDamage>4</defaultDamage>
+		<explosionHeatEnergyPerCell>25</explosionHeatEnergyPerCell>
+		<explosionSnowMeltAmount>1</explosionSnowMeltAmount>
+		<explosionCellMote>Mote_BlastFlame</explosionCellMote>
+		<explosionColorEdge>(1, 0.7, 0.7)</explosionColorEdge>
+		<explosionInteriorMote>Mote_ElectricalSpark</explosionInteriorMote>
+		<soundExplosion>Explosion_Flame</soundExplosion>
+	</DamageDef>
+
+  <ThingDef Class="AbilityUser.ProjectileDef_Ability" ParentName="BaseBullet">
+    <defName>Projectile_OraPunch</defName>
+    <thingClass>TimeStopMod.Projectile_OraPunch</thingClass>
+    <label>OraPunch</label>
+	  <graphicData>
+      <texPath>Spells/OraPunch</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <soundExplode>TrapSpring</soundExplode>
+	    <flyOverhead>false</flyOverhead>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <speed>15</speed>
+    </projectile>
+  </ThingDef>
+
+	<TraitDef>
+		<defName>StarPlatinumUser</defName>
+		<ignoreConfigErrors>true</ignoreConfigErrors>
+		<commonality>0</commonality>
+		<degreeDatas>	
+		  <li>
+			<label>StarPlatinum</label>
+			<description>Your Jotaro</description>
+			<degree>4</degree>
+			<statOffsets>
+				<MoveSpeed>.10</MoveSpeed>
+			</statOffsets>
+		  </li>
+		</degreeDatas>
+	</TraitDef>
+
+  <JobDef>
+	  <defName>JojoCastAbilityVerb</defName>
+	  <driverClass>TimeStopMod.JojoJobDriver_CastAbilityVerb</driverClass>
+	  <reportString>Using an ability</reportString>
+    <alwaysShowWeapon>true</alwaysShowWeapon>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+</Defs>

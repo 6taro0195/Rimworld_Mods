@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+    <name>JotaroMod</name>
+    <author>6taro</author>
+    <description>
+注意(Caution)
+JecsToolsを前提としています。
+It is premised on Jecs Tools.
+
+説明(Description):
+このMODはジョジョの奇妙な冒険のスタープラチナをベースとした要素が追加されます。
+スタープラチナを使うには性格にスタープラチナを追加する必要があります。
+This mod adds Star Platinum from JoJo's Bizarre Adventure and numerous abilities.
+In order for your pawns to be able to use Star Platinum, make sure they have the Star Platinum trait.
+
+スキル一覧(Skill list):
+
+オラパンチ(OraPunch)
+15ダメージのパンチを繰り出します。
+Punch 15 damage.
+
+オララッシュ(OraRush)
+パンチを連続で繰り出します。
+Punch continuously.
+
+スタープラチナザワールド(StarPlatinumTheWorld)
+自分以外の全てを止めます。例:ポーン、弾丸　他..
+Stop everything except yourself. Example:Pawn, Bullets etc ..
+
+プロテクト(Protect)
+自分の周りの弾丸を止めます。
+Stop the bullets around you.
+
+
+上記の要素は既に追加されていますが、このMODはまだ完璧にはできてませんごめんなさい。
+1.1~1.3バージョンもこれから作っていきます。
+バグなどあれば報告してくれるとありがたいです。
+
+The above elements have already been added, but I'm sorry this mod hasn't been perfected yet.
+I will implement 1.1 ~ 1.3 versions from now on.
+I would appreciate it if you could report any bugs in the comments.
+
+更新履歴(Change log)
+
+2021/12/19
+1.3へアップデートしました。時間停止中、オラパンチが発動しないバグを修正しました。
+Updated to 1.3. Fixed a bug that Ora Punch did not activate while the time was stopped.
+
+	</description>
+    <supportedVersions>
+        <li>1.0</li>
+		<li>1.3</li>
+    </supportedVersions>
+	<packageId>6taro.JotaroMod</packageId>
+    <modDependenciesByVersion>
+		<v1.3>
+		  <li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		  </li>
+		  <li>
+			<packageId>UnlimitedHugs.HugsLib</packageId>
+			<displayName>HugsLib</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=818773962</steamWorkshopUrl>
+			<downloadUrl>https://ludeon.com/forums/index.php?topic=28066.0</downloadUrl>
+		  </li>
+		  <li>
+			<packageId>jecrell.jecstools</packageId>
+			<displayName>JecsTools</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=932008009</steamWorkshopUrl>
+			<downloadUrl>https://discord.gg/AaVFA7V</downloadUrl>
+		  </li>
+		</v1.3>
+    </modDependenciesByVersion>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Royalty</li>
+		<li>UnlimitedHugs.HugsLib</li>
+		<li>jecrell.jecstools</li>
+    </loadAfter>
+</ModMetaData>

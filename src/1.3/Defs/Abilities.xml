@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+
+  <AbilityUser.AbilityDef Name="StarPlatinumOn">
+    <abilityClass>AbilityUser.PawnAbility</abilityClass>
+    <uiIconPath>UI/starplatinumon</uiIconPath>
+    <defName>StarPlatinumOn</defName>
+    <label>Star Platinum</label>
+    <description>Summon Star Platinum.</description>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+        <verbClass>JojoMod.Verb_UseStandOn</verbClass>
+			  <tooltipShowProjectileDamage>false</tooltipShowProjectileDamage>
+			  <tooltipShowExtraDamages>false</tooltipShowExtraDamages>
+			  <tooltipShowHediffsToApply>false</tooltipShowHediffsToApply>
+			  <tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+        <hasStandardCommand>true</hasStandardCommand>
+        <abilityDef>StarPlatinumOn</abilityDef>
+        <isViolent>false</isViolent>
+        <warmupTime>0</warmupTime>
+        <SecondsToRecharge>0</SecondsToRecharge>
+        <range>0</range>
+        <muzzleFlashScale>10</muzzleFlashScale>
+        <isPrimary>false</isPrimary>
+        <AbilityTargetCategory>TargetSelf</AbilityTargetCategory>
+        <targetParams>
+            <canTargetPawns>true</canTargetPawns>
+            <canTargetBuildings>false</canTargetBuildings>
+            <canTargetSelf>true</canTargetSelf>
+            <canTargetLocations>false</canTargetLocations>
+        </targetParams>
+        <hediffsToApply>
+	        <li>
+	          <hediffDef>StandOnHD</hediffDef>
+	          <applyChance>1.0</applyChance>
+			      <severity>1.0</severity>
+	        </li>
+        </hediffsToApply>
+    </MainVerb>
+  </AbilityUser.AbilityDef>
+
+  <AbilityUser.AbilityDef Name="OraPunch">
+    <abilityClass>AbilityUser.PawnAbility</abilityClass>
+    <uiIconPath>UI/orapunch</uiIconPath>
+    <defName>SingleOraPunchAbility</defName>
+    <label>Ora Punch</label>
+    <description>Punch using Star Platinum.</description>
+	  <MainVerb Class="AbilityUser.VerbProperties_Ability">
+        <verbClass>AbilityUser.Verb_UseAbility</verbClass>
+			    <tooltipShowProjectileDamage>true</tooltipShowProjectileDamage>
+			    <tooltipShowExtraDamages>true</tooltipShowExtraDamages>
+			    <tooltipShowHediffsToApply>true</tooltipShowHediffsToApply>
+			    <tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Projectile_OraPunch</defaultProjectile>
+		    <abilityDef>SingleOraPunchAbility</abilityDef>
+        <warmupTime>0</warmupTime>
+        <SecondsToRecharge>0</SecondsToRecharge>
+        <range>3</range>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <isPrimary>false</isPrimary>
+		    <isViolent>true</isViolent>
+        <canCastInMelee>true</canCastInMelee>
+		    <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+		    <AlwaysHits>true</AlwaysHits>
+		    <targetParams>
+			      <canTargetPawns>true</canTargetPawns>
+			      <canTargetBuildings>true</canTargetBuildings>
+			      <canTargetSelf>false</canTargetSelf>
+			      <canTargetLocations>false</canTargetLocations>
+		    </targetParams>
+    </MainVerb>
+  </AbilityUser.AbilityDef>
+
+  <AbilityUser.AbilityDef Name="Orarush">
+    <abilityClass>AbilityUser.PawnAbility</abilityClass>
+    <uiIconPath>UI/orarush</uiIconPath>
+    <defName>OrarushAbility</defName>
+    <label>Ora Barrage</label>
+    <description>Star Platinum's signature move.</description>
+	  <MainVerb Class="AbilityUser.VerbProperties_Ability">
+        <verbClass>JojoMod.JojoVerb_UseAbility</verbClass>
+			      <tooltipShowProjectileDamage>true</tooltipShowProjectileDamage>
+			      <tooltipShowExtraDamages>true</tooltipShowExtraDamages>
+			      <tooltipShowHediffsToApply>true</tooltipShowHediffsToApply>
+			      <tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Projectile_OraBarrage</defaultProjectile>
+		    <abilityDef>OrarushAbility</abilityDef>
+        <warmupTime>0</warmupTime>
+        <SecondsToRecharge>4</SecondsToRecharge>
+        <range>3</range>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <isPrimary>false</isPrimary>
+		    <isViolent>true</isViolent>
+        <canCastInMelee>true</canCastInMelee>
+		    <burstShotCount>100</burstShotCount>
+        <ticksBetweenBurstShots>2</ticksBetweenBurstShots>
+		    <AlwaysHits>true</AlwaysHits>
+		    <targetParams>
+			      <canTargetPawns>true</canTargetPawns>
+			      <canTargetBuildings>true</canTargetBuildings>
+			      <canTargetSelf>false</canTargetSelf>
+			      <canTargetLocations>false</canTargetLocations>
+		    </targetParams>
+    </MainVerb>
+  </AbilityUser.AbilityDef>
+
+   <AbilityUser.AbilityDef Name="TimeStop">
+    <abilityClass>AbilityUser.PawnAbility</abilityClass>
+    <uiIconPath>UI/starplatinumtheworld</uiIconPath>
+    <defName>TimeStopAbility</defName>
+    <label>The World</label>
+    <description>Stops time for 10 seconds.</description>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+        <verbClass>JojoMod.Verb_TimeStop</verbClass>
+			  <tooltipShowProjectileDamage>false</tooltipShowProjectileDamage>
+			  <tooltipShowExtraDamages>false</tooltipShowExtraDamages>
+			  <tooltipShowHediffsToApply>false</tooltipShowHediffsToApply>
+			  <tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+        <hasStandardCommand>true</hasStandardCommand>
+        <abilityDef>TimeStopAbility</abilityDef>
+        <isViolent>false</isViolent>
+        <warmupTime>0</warmupTime>
+        <SecondsToRecharge>25.0</SecondsToRecharge>
+        <range>0</range>
+        <muzzleFlashScale>10</muzzleFlashScale>
+        <isPrimary>false</isPrimary>
+        <AbilityTargetCategory>TargetSelf</AbilityTargetCategory>
+        <targetParams>
+            <canTargetPawns>true</canTargetPawns>
+            <canTargetBuildings>false</canTargetBuildings>
+            <canTargetSelf>true</canTargetSelf>
+            <canTargetLocations>false</canTargetLocations>
+        </targetParams>
+        <hediffsToApply>
+	        <li>
+	          <hediffDef>TimeStopAbilityHD</hediffDef>
+	          <applyChance>1.0</applyChance>
+			      <severity>1.0</severity>
+	        </li>
+        </hediffsToApply>
+    </MainVerb>
+  </AbilityUser.AbilityDef>
+
+   <AbilityUser.AbilityDef Name="StandShield">
+    <abilityClass>AbilityUser.PawnAbility</abilityClass>
+    <uiIconPath>UI/standshield</uiIconPath>
+    <defName>StandShieldAbility</defName>
+    <label>Bullet Block</label>
+    <description>Shield the user from incoming projectiles.</description>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+        <verbClass>JojoMod.Verb_UseStandAbility</verbClass>
+			  <tooltipShowProjectileDamage>false</tooltipShowProjectileDamage>
+			  <tooltipShowExtraDamages>false</tooltipShowExtraDamages>
+			  <tooltipShowHediffsToApply>false</tooltipShowHediffsToApply>
+			  <tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+        <hasStandardCommand>true</hasStandardCommand>
+        <abilityDef>StandShieldAbility</abilityDef>
+        <isViolent>false</isViolent>
+        <warmupTime>0</warmupTime>
+        <SecondsToRecharge>50</SecondsToRecharge>
+        <range>0</range>
+        <muzzleFlashScale>10</muzzleFlashScale>
+        <isPrimary>false</isPrimary>
+        <AbilityTargetCategory>TargetSelf</AbilityTargetCategory>
+        <targetParams>
+            <canTargetPawns>true</canTargetPawns>
+            <canTargetBuildings>false</canTargetBuildings>
+            <canTargetSelf>true</canTargetSelf>
+            <canTargetLocations>false</canTargetLocations>
+        </targetParams>
+        <hediffsToApply>
+	        <li>
+	          <hediffDef>StandShieldHD</hediffDef>
+	          <applyChance>1.0</applyChance>
+			      <severity>1.0</severity>
+	        </li>
+        </hediffsToApply>
+    </MainVerb>
+  </AbilityUser.AbilityDef>
+
+  <AbilityUser.AbilityDef>
+    <abilityClass>AbilityUser.PawnAbility</abilityClass>
+    <defName>StandPushAbility</defName>
+    <label>Stand Push</label>
+    <uiIconPath>UI/standpush</uiIconPath>
+    <description>Knock targets back for about 8 tiles.</description>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>AbilityUser.Verb_UseAbility</verbClass>
+      <tooltipShowProjectileDamage>false</tooltipShowProjectileDamage>
+      <tooltipShowExtraDamages>false</tooltipShowExtraDamages>
+      <tooltipShowHediffsToApply>false</tooltipShowHediffsToApply>
+      <tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>StandPushPunch_P</defaultProjectile>
+      <abilityDef>StandPushAbility</abilityDef>
+      <isViolent>false</isViolent>
+      <warmupTime>0</warmupTime>
+      <SecondsToRecharge>5.0</SecondsToRecharge>
+      <range>2</range>
+      <burstShotCount>1</burstShotCount>
+      <ticksBetweenBurstShots>2</ticksBetweenBurstShots>
+
+      <muzzleFlashScale>20</muzzleFlashScale>
+      <isPrimary>false</isPrimary>
+      <canCastInMelee>true</canCastInMelee>
+      <extraDamages>
+        <li>
+          <damage>1</damage>
+          <damageDef>StandPushPunch_D</damageDef>
+          <chance>1.0</chance>
+        </li>
+      </extraDamages>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetItems>false</canTargetItems>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </MainVerb>
+  </AbilityUser.AbilityDef>
+
+  <AbilityUser.AbilityDef Name="Teleport">
+    <abilityClass>AbilityUser.PawnAbility</abilityClass>
+    <uiIconPath>UI/timeteleport</uiIconPath>
+    <defName>TeleportAbility</defName>
+    <label>Timeskip</label>
+    <description>Stops time to move to a location. Cannot be used during Timestop.</description>
+	  <MainVerb Class="AbilityUser.VerbProperties_Ability">
+        <verbClass>JojoMod.Verb_UseTeleport</verbClass>
+			    <tooltipShowProjectileDamage>true</tooltipShowProjectileDamage>
+			    <tooltipShowExtraDamages>true</tooltipShowExtraDamages>
+			    <tooltipShowHediffsToApply>true</tooltipShowHediffsToApply>
+			    <tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+        <hasStandardCommand>true</hasStandardCommand>
+		    <abilityDef>SingleOraPunchAbility</abilityDef>
+        <warmupTime>0</warmupTime>
+        <SecondsToRecharge>10</SecondsToRecharge>
+        <range>20</range>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <isPrimary>false</isPrimary>
+		    <isViolent>false</isViolent>
+        <canCastInMelee>true</canCastInMelee>
+		    <AlwaysHits>true</AlwaysHits>
+		    <targetParams>
+			      <canTargetPawns>false</canTargetPawns>
+			      <canTargetBuildings>false</canTargetBuildings>
+			      <canTargetSelf>false</canTargetSelf>
+			      <canTargetLocations>true</canTargetLocations>
+		    </targetParams>
+    </MainVerb>
+  </AbilityUser.AbilityDef>
+
+  <DamageDef Name="Jojo_PunchBase" Abstract="True">
+    <workerClass>DamageWorker_AddInjury</workerClass>
+	<defaultArmorPenetration>5</defaultArmorPenetration>
+  </DamageDef>
+
+	<DamageDef ParentName="Jojo_PunchBase">
+    <defName>OraPunch</defName>
+    <label>OraPunch</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <deathMessage>{0} has been beaten to death.</deathMessage>
+    <hediff>Punch</hediff>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <armorCategory>Blunt</armorCategory>
+    <overkillPctToDestroyPart>0~0.7</overkillPctToDestroyPart>
+    <isRanged>true</isRanged>
+    <makesAnimalsFlee>true</makesAnimalsFlee>
+	</DamageDef>
+
+  <DamageDef>
+    <defName>StandPushPunch_D</defName>
+    <label>stand push</label>
+    <workerClass>JojoMod.DamageWorker_StandPush</workerClass>
+    <externalViolence>false</externalViolence>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+	  <harmsHealth>false</harmsHealth>
+	  <armorCategory>Heat</armorCategory>
+  </DamageDef>
+
+  <ThingDef Class="AbilityUser.ProjectileDef_Ability" ParentName="BaseBullet">
+    <defName>Projectile_OraPunch</defName>
+    <thingClass>JojoMod.Projectile_OraPunch</thingClass>
+    <label>Ora Punch</label>
+	  <graphicData>
+      <texPath>Spells/OraPunch</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <soundExplode>TrapSpring</soundExplode>
+	    <flyOverhead>false</flyOverhead>
+      <damageDef>OraPunch</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <speed>15</speed>
+    </projectile>
+  </ThingDef>
+  
+  <ThingDef Class="AbilityUser.ProjectileDef_Ability" ParentName="BaseBullet">
+    <defName>Projectile_OraBarrage</defName>
+    <thingClass>JojoMod.Projectile_OraPunch</thingClass>
+    <label>Ora Punches</label>
+	  <graphicData>
+      <texPath>Spells/OraPunch</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <soundExplode>TrapSpring</soundExplode>
+	    <flyOverhead>false</flyOverhead>
+      <damageDef>OraPunch</damageDef>
+      <damageAmountBase>2</damageAmountBase>
+      <speed>15</speed>
+    </projectile>
+  </ThingDef>
+  
+  <ThingDef Class="AbilityUser.ProjectileDef_Ability" ParentName="BaseBullet">
+   <defName>StandPushPunch_P</defName>
+   <thingClass>AbilityUser.Projectile_Ability</thingClass>
+   <label>stand push punch</label>
+    <graphicData>
+		  <texPath>Spells/OraPunch</texPath>
+		  <graphicClass>Graphic_Single</graphicClass>
+	  </graphicData>
+   <projectile>
+		<flyOverhead>true</flyOverhead>
+		<damageDef>Stun</damageDef>
+		<damageAmountBase>0</damageAmountBase>
+		<speed>9999</speed>
+   </projectile>
+   <HealFailChance>0.1</HealFailChance>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet" Name="PJ_PFlyingObject">
+    <defName>Jojo_FlyingObject</defName>
+    <thingClass>JojoMod.FlyingObject</thingClass>
+    <label>flying object</label>
+    <graphicData>
+      <texPath>Spells/OraPunch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <flyOverhead>true</flyOverhead>
+      <damageDef>Stun</damageDef>
+      <damageAmountBase>0</damageAmountBase>
+      <speed>10</speed>
+    </projectile>
+  </ThingDef>
+
+	<TraitDef>
+		<defName>StarPlatinumUser</defName>
+		<ignoreConfigErrors>true</ignoreConfigErrors>
+		<commonality>0</commonality>
+		<degreeDatas>	
+		  <li>
+			<label>Star Platinum</label>
+			<description>You have unlocked a new Stand:
+「Star Platinum」 </description>
+			<degree>4</degree>
+			<statOffsets>
+				<MoveSpeed>.10</MoveSpeed>
+			</statOffsets>
+		  </li>
+		</degreeDatas>
+	</TraitDef>
+
+  <JobDef>
+	  <defName>JojoCastAbilityVerb</defName>
+	  <driverClass>JojoMod.JojoJobDriver_CastAbilityVerb</driverClass>
+	  <reportString>Using an ability</reportString>
+    <alwaysShowWeapon>true</alwaysShowWeapon>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+	  <defName>JojoCastAbilitySelf</defName>
+	  <driverClass>JojoMod.JojoJobDriver_CastAbilitySelf</driverClass>
+	  <reportString>Using an ability</reportString>
+    <alwaysShowWeapon>true</alwaysShowWeapon>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+</Defs>

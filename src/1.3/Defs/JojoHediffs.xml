@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+
+  <HediffDef Name="PunchBase" Abstract="True">
+    <hediffClass>Hediff_Injury</hediffClass>
+    <tendable>true</tendable>
+    <displayWound>true</displayWound>
+    <labelNounPretty>{0} in the {1}</labelNounPretty>
+  </HediffDef>
+
+  <HediffDef ParentName="PunchBase">
+    <defName>Punch</defName>
+    <label>Punch</label>
+    <labelNoun>a punch wound</labelNoun>
+    <description>a punch wound.</description>
+    <comps>
+      <li Class="HediffCompProperties_TendDuration">
+        <labelTendedWell>bandaged</labelTendedWell>
+        <labelTendedWellInner>sutured</labelTendedWellInner>
+        <labelSolidTendedWell>set</labelSolidTendedWell>
+      </li>
+      <li Class="HediffCompProperties_Infecter">
+        <infectionChance>0.15</infectionChance>
+      </li>
+      <li Class="HediffCompProperties_GetsPermanent">
+        <permanentLabel>old gunshot</permanentLabel>
+        <instantlyPermanentLabel>permanent gunshot injury</instantlyPermanentLabel>
+      </li>
+    </comps>
+    <injuryProps>
+      <painPerSeverity>0.0125</painPerSeverity>
+      <averagePainPerSeverityPermanent>0.00625</averagePainPerSeverityPermanent>
+      <bleedRate>0.06</bleedRate>
+      <canMerge>false</canMerge>
+      <destroyedLabel>Shot off</destroyedLabel>
+      <destroyedOutLabel>Shot out</destroyedOutLabel>
+    </injuryProps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>StandOnHD</defName>
+	  <hediffClass>HediffWithComps</hediffClass>
+	  <label>StandOn</label>
+    <description>The stand is currently active.</description>
+    <defaultLabelColor>(.4,.65,1)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+	  <makesSickThought>false</makesSickThought>
+	  <tendable>false</tendable>
+	  <maxSeverity>6.0</maxSeverity>
+	  <initialSeverity>.5</initialSeverity>
+	  <isBad>false</isBad>
+	  <comps>
+      <li>
+        <compClass>JojoMod.HediffComp_StandOn</compClass>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.5</severityPerDay>
+      </li>	  
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>StandShieldHD</defName>
+	  <hediffClass>HediffWithComps</hediffClass>
+	  <label>Bullet Block</label>
+    <description>Block incoming projectiles.</description>
+    <defaultLabelColor>(.4,.65,1)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+	  <makesSickThought>false</makesSickThought>
+	  <tendable>false</tendable>
+	  <maxSeverity>6.0</maxSeverity>
+	  <initialSeverity>.5</initialSeverity>
+	  <isBad>false</isBad>
+	  <comps>
+      <li>
+        <compClass>JojoMod.HediffComp_StandShield</compClass>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.5</severityPerDay>
+      </li>	  
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TimeStopAbilityHD</defName>
+	  <hediffClass>HediffWithComps</hediffClass>
+	  <label>Timestop</label>
+    <description>The World is currently active.</description>
+    <defaultLabelColor>(.4,.65,1)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+	  <makesSickThought>false</makesSickThought>
+	  <tendable>false</tendable>
+	  <maxSeverity>6.0</maxSeverity>
+	  <initialSeverity>.5</initialSeverity>
+	  <isBad>false</isBad>
+	  <comps>
+      <li>
+        <compClass>JojoMod.HediffComp_TimeStop</compClass>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.5</severityPerDay>
+      </li>	  
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TimeStopShieldHD</defName>
+	  <hediffClass>HediffWithComps</hediffClass>
+	  <label>TimestopShield</label>
+    <description>Prevents the caster from being affected with timestop.</description>
+    <defaultLabelColor>(.4,.65,1)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+	  <makesSickThought>false</makesSickThought>
+	  <tendable>false</tendable>
+	  <maxSeverity>6.0</maxSeverity>
+	  <initialSeverity>.5</initialSeverity>
+	  <isBad>false</isBad>
+	  <comps>
+      <li>
+        <compClass>JojoMod.HediffComp_TimeStopShield</compClass>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.5</severityPerDay>
+      </li>	  
+    </comps>
+  </HediffDef>
+
+</Defs>

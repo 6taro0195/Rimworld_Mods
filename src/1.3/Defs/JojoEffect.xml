@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>StarPlatinumModel</defName>
+    <graphicData>
+        <texPath>Effects/starplatinummodel</texPath>
+        <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <thingClass>MoteThrownAttached</thingClass>
+    <altitudeLayer>PawnRope</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+      <fadeInTime>0</fadeInTime>
+      <solidTime>180</solidTime>
+
+    </mote>
+  </ThingDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>TimeStopEffect</defName>
+    <graphicData>
+        <texPath>Effects/timestopeffect</texPath>
+        <shaderType>Mote</shaderType>
+    </graphicData>
+    <thingClass>MoteThrownAttached</thingClass>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>10</solidTime>
+        <fadeOutTime>1</fadeOutTime>
+        <collide>false</collide>
+        <growthRate>600</growthRate>
+    </mote>
+  </ThingDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>TimeStopEffectSecond</defName>
+    <graphicData>
+        <texPath>Effects/timestopeffect2</texPath>
+        <shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <thingClass>MoteThrownAttached</thingClass>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>1</solidTime>
+        <fadeOutTime>1</fadeOutTime>
+        <collide>false</collide>
+        <growthRate>600</growthRate>
+    </mote>
+  </ThingDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>TimeStopEffectSmall</defName>
+    <graphicData>
+        <texPath>Effects/timestopeffectsmall</texPath>
+        <shaderType>Mote</shaderType>
+    </graphicData>
+    <thingClass>MoteThrownAttached</thingClass>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>1</solidTime>
+        <fadeOutTime>0.5</fadeOutTime>
+        <collide>true</collide>
+        <growthRate>200</growthRate>
+    </mote>
+  </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+    <defName>TimeStopEffectSmallSecond</defName>
+    <graphicData>
+        <texPath>Effects/timestopeffectsmall2</texPath>
+        <shaderType>Mote</shaderType>
+    </graphicData>
+    <thingClass>MoteThrownAttached</thingClass>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>1</solidTime>
+        <fadeOutTime>0.5</fadeOutTime>
+        <collide>true</collide>
+        <growthRate>200</growthRate>
+    </mote>
+  </ThingDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>TimeStopEffectSmallThird</defName>
+    <graphicData>
+        <texPath>Effects/timestopeffectsmall</texPath>
+        <shaderType>Mote</shaderType>
+    </graphicData>
+    <thingClass>MoteThrownAttached</thingClass>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>1</solidTime>
+        <fadeOutTime>0.5</fadeOutTime>
+        <collide>true</collide>
+        <growthRate>300</growthRate>
+    </mote>
+  </ThingDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>TimeStopEffectSmallForce</defName>
+    <graphicData>
+        <texPath>Effects/timestopeffectsmall2</texPath>
+        <shaderType>Mote</shaderType>
+    </graphicData>
+    <thingClass>MoteThrownAttached</thingClass>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>1</solidTime>
+        <fadeOutTime>0.5</fadeOutTime>
+        <collide>true</collide>
+        <growthRate>300</growthRate>
+    </mote>
+  </ThingDef>
+  
+  <ThingDef ParentName="MoteBase">
+    <defName>TimeTeleportEffect</defName>
+    <graphicData>
+        <texPath>Effects/timestopeffect</texPath>
+        <shaderType>Mote</shaderType>
+    </graphicData>
+    <thingClass>MoteThrownAttached</thingClass>
+    <altitudeLayer>Skyfaller</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0.2</solidTime>
+        <fadeOutTime>0</fadeOutTime>
+        <collide>false</collide>
+    </mote>
+  </ThingDef>
+
+</Defs>
